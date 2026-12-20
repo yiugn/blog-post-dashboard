@@ -3,10 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101a2b">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="Gemini Decision 2 실전 적용 발표자료. 생성·판단·검증과 진단검사의학 적용 사례.">
 <title>Gemini Decision 2 | 실전 적용</title>
 <style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;650;700;750&family=Noto+Sans+KR:wght@400;450;500;550;600;650;700;750;800&display=swap" rel="stylesheet">
+
 :root{
   --ink:#15243a;--ink-soft:#34445c;--muted:#67768a;--muted-2:#8894a4;
   --canvas:#f7f6f1;--white:#fffefa;--line:#e5e6e1;--line-2:#d7ddd8;
@@ -151,7 +155,7 @@ button{font:inherit}
  .takeaway-role{grid-template-columns:105px 1fr;padding:15px}.takeaway-role b{font-size:23px}.takeaway-role span{font-size:16px}.refs-panel{padding:21px}.refs-panel ol{font-size:15px}
  .controls{position:sticky;bottom:0;z-index:20;width:100%;height:60px;padding:5px 9px;background:rgba(16,26,43,.97);gap:7px}.nav-btn{font-size:12px;padding:9px 12px}.progress{width:15vw}.slide-count{font-size:11px;min-width:51px}.overview{position:fixed}.overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.thumb{min-height:95px;padding:13px}.thumb span{font-size:14px}
 }
-@media(min-width:761px) and (max-height:820px){
+@media(min-width:761px) and (max-height:760px){
  .slide{padding:3.5% 4.5% 2.7%}
  .slide-head{margin-bottom:.7%}
  .meta-row{margin-bottom:.9%}
@@ -164,12 +168,180 @@ button{font:inherit}
  .cards-grid.six .card-marker{width:25px;height:25px;font-size:11px}
  .cards-grid.six .card h3{font-size:clamp(17px,1.25vw,19px)}
  .cards-grid.six .card-body{font-size:clamp(15px,1.08vw,16px);line-height:1.4}
- .slide[data-slide="14"] .cards-grid.six .card-body{font-size:16px;line-height:1.43}
- .slide[data-slide="14"] .cards-grid.six .card{padding:13px 15px}
- .slide[data-slide="14"] .cards-grid.six .card-head{margin-bottom:7px}
  .content>.banner{font-size:clamp(14px,1.06vw,15px);padding:9px 15px}
 }
 @media(min-width:761px) and (max-height:700px){.app{padding:8px 15px 5px;gap:5px}.stage{width:min(calc(100vw - 30px),calc((100svh - 68px)*16/9));border-radius:14px}.slide{padding:3.8% 4.5% 2.9%}.slide-title{font-size:clamp(32px,3vw,48px)}.slide-subtitle{font-size:clamp(16px,1.2vw,20px)}.content{gap:12px}.card{padding:17px 20px}.card-body{font-size:clamp(15px,1vw,17px)}.card h3{font-size:clamp(18px,1.3vw,22px)}.controls{height:42px;width:min(100%,calc((100svh - 68px)*16/9))}.nav-btn{padding:7px 13px}}
+
+/* ─────────────────────────────────────────────────────────────
+   VISUAL SYSTEM v3 · White / Blue / Black · editorial typography
+   ───────────────────────────────────────────────────────────── */
+:root{
+  --ink:#101828;--ink-soft:#263449;--muted:#4b5b70;--muted-2:#77859a;
+  --canvas:#ffffff;--white:#ffffff;--line:#e5eaf2;--line-2:#d6e0ee;
+  --teal:#245fe8;--teal-soft:#edf3ff;--blue:#245fe8;--blue-soft:#edf3ff;
+  --amber:#245fe8;--amber-soft:#edf3ff;--red:#245fe8;--red-soft:#edf3ff;
+  --night:#101828;--night-2:#172338;
+  --shadow:0 16px 48px rgba(15,31,58,.075);
+}
+html,body{background:#fff!important;color:var(--ink)}
+body{font-family:"Manrope","Noto Sans KR","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#fff!important;letter-spacing:-.018em}
+.app{background:#fff;gap:10px;padding:12px 20px 8px}
+.stage{background:#fff;border:1px solid #edf1f6;border-radius:16px;box-shadow:0 12px 42px rgba(15,31,58,.075)}
+.stage:before{display:none}
+.slide{background:#fff;padding:4.3% 5.1% 3.3%}
+.slide:after{display:none}
+.slide-head{margin-bottom:1.45%}
+.meta-row{margin-bottom:1.15%}
+.kicker{font-size:clamp(12px,.88vw,15px);font-weight:650;letter-spacing:.095em;color:#245fe8}
+.kicker:before{width:19px;height:2px;background:#245fe8}
+.index{font-size:13px;font-weight:600;color:#9aa6b7;letter-spacing:.1em}
+.slide-title{font-family:"Manrope","Noto Sans KR",sans-serif;font-size:clamp(31px,2.35vw,46px);font-weight:650;line-height:1.2;letter-spacing:-.045em;color:#111827;max-width:1450px}
+.slide-subtitle{font-size:clamp(19px,1.28vw,25px);font-weight:400;line-height:1.58;letter-spacing:-.025em;color:#526176;margin-top:1.05%;max-width:1420px}
+.content{gap:clamp(16px,1.45vw,25px);padding:1.2% 0 1%}
+.cards-grid{gap:clamp(16px,1.35vw,24px)}
+.cards-grid.six{gap:clamp(13px,1.05vw,19px)}
+.card{background:#fff;border:1px solid #e5eaf2;border-radius:13px;box-shadow:0 3px 14px rgba(16,36,72,.035);padding:clamp(20px,1.65vw,30px) clamp(21px,1.75vw,32px)}
+.card:before{width:3px;background:#245fe8}
+.card.blue:before,.card.amber:before,.card.red:before{background:#245fe8}
+.card-head{gap:11px;margin-bottom:clamp(12px,.9vw,17px)}
+.card-marker,.card.blue .card-marker,.card.amber .card-marker,.card.red .card-marker{width:29px;height:29px;border-radius:8px;background:#edf3ff;color:#245fe8;font-size:12px;font-weight:700}
+.card h3{font-size:clamp(21px,1.32vw,25px);font-weight:650;line-height:1.32;letter-spacing:-.035em;color:#142033}
+.card-body{font-size:clamp(18px,1.05vw,21px);font-weight:400;line-height:1.62;letter-spacing:-.024em;color:#35445a}
+.card-body strong{font-weight:650;color:#101828}
+.banner{background:#f2f6ff;border:1px solid #dce7ff;border-radius:11px;color:#233f70;font-size:clamp(17px,1.02vw,20px);font-weight:550;line-height:1.58;padding:clamp(13px,1.05vw,19px) clamp(17px,1.4vw,26px)}
+.banner:before{color:#245fe8;font-size:10px;font-weight:750}
+.pill{background:#fff;border-color:#e0e7f2;color:#47566b;font-size:14px;font-weight:550;padding:8px 13px}
+.metric-grid{gap:11px}
+.metric{background:#f8faff;border:1px solid #e3eaf6;border-radius:10px;padding:13px 17px}
+.metric span{font-size:14px;font-weight:550;color:#66758b}
+.metric b{font-size:clamp(19px,1.18vw,23px);font-weight:700;color:#1d4ed8;letter-spacing:-.035em}
+.slide-foot{border-top:1px solid #e7ebf2;color:#8995a6;font-size:12px;font-weight:450;letter-spacing:0;padding-top:clamp(9px,.75vw,14px);margin-top:1.05%}
+.slide-foot .foot-brand{font-weight:600;color:#93a0b2;letter-spacing:.085em}
+/* Cover: restrained title weight and generous white space */
+.slide.cover{background:#fff;padding:5% 6% 3.8%}
+.cover-layout{grid-template-columns:1.28fr .82fr;gap:5.5%}
+.cover-overline{font-size:14px;font-weight:650;letter-spacing:.13em;color:#245fe8;margin-bottom:4.7%}
+.cover-overline:before{background:#245fe8;width:28px}
+.cover-title{font-size:clamp(54px,4.65vw,88px);font-weight:650;line-height:1.08;letter-spacing:-.065em;color:#111827;margin-bottom:4%}
+.cover-title em{color:#245fe8}
+.cover-sub{font-size:clamp(22px,1.55vw,29px);font-weight:400;line-height:1.58;color:#4b5b70;letter-spacing:-.025em;max-width:850px}
+.cover-quote{margin-top:6%;border-left:2px solid #245fe8;font-size:clamp(18px,1.13vw,22px);font-weight:500;line-height:1.6;color:#526176;padding-left:19px}
+.cover-cards{gap:13px}
+.cover-cards .card{min-height:112px;padding:23px 25px}
+.cover-cards .card h3{font-size:23px;font-weight:650}
+.cover-cards .card-body{font-size:18px}
+/* Compare and role hierarchy */
+.compare-grid{gap:22px}
+.compare-panel,.compare-panel:last-child{background:#f7f9fd;border:1px solid #e5ebf4;border-radius:14px;padding:clamp(24px,2.1vw,38px);min-height:160px}
+.compare-panel:last-child{background:#f1f6ff;border-color:#dfe9ff}
+.compare-label,.compare-panel:last-child .compare-label{font-size:14px;font-weight:650;letter-spacing:.08em;color:#245fe8;margin-bottom:14px}
+.compare-text{font-size:clamp(23px,1.55vw,30px);font-weight:550;line-height:1.5;letter-spacing:-.035em;color:#172338}
+.role-grid{gap:13px}
+.role{background:#fff;border:1px solid #e5eaf2;border-radius:12px;padding:17px 20px;gap:14px}
+.role-mark,.role:nth-child(2) .role-mark,.role:nth-child(3) .role-mark{width:4px;height:38px;background:#245fe8;border-radius:4px}
+.role strong{font-size:21px;font-weight:650;color:#172338;margin-bottom:3px}
+.role span{font-size:17px;color:#59687d;line-height:1.45}
+.pullquote{font-size:clamp(23px,1.55vw,30px);font-weight:550;line-height:1.5;letter-spacing:-.03em;color:#172338;border-left:3px solid #245fe8;padding-left:19px}
+.pullquote em{color:#245fe8}
+/* Model flow */
+.model-flow{gap:10px}
+.model-node{min-height:86px;padding:17px 18px;background:#f7f9fd;border:1px solid #e5ebf4;border-radius:11px}
+.model-node b{font-size:clamp(17px,1.08vw,21px);font-weight:650;color:#172338;margin-bottom:6px}
+.model-node span{font-size:clamp(14px,.93vw,18px);line-height:1.5;color:#5c6b80}
+.model-arrow{color:#8ba7d8;font-size:26px}
+.model-slide .content{gap:15px}
+.model-slide .card{padding-top:20px;padding-bottom:20px}
+.model-slide .banner{padding-top:11px;padding-bottom:11px}
+.model-slide .metric{padding:10px 14px}
+/* Timeline and cost cards */
+.timeline{gap:13px}
+.timeline:before{background:#d7e2f3}
+.timeline-step{background:#fff;border:1px solid #e5eaf2;border-radius:12px;padding:23px 19px 20px;min-height:160px}
+.timeline-step b{background:#245fe8;box-shadow:0 0 0 6px #fff;font-size:14px;font-weight:650}
+.timeline-step h3{font-size:21px;font-weight:650;letter-spacing:-.03em;color:#172338}
+.timeline-step p{font-size:17px;line-height:1.55;color:#59687d}
+.cost-grid{gap:14px}
+.cost-card{background:#fff;border:1px solid #e5eaf2;border-radius:13px;padding:24px 25px;min-height:210px}
+.cost-card:before,.cost-card.blue:before,.cost-card.red:before{height:3px;background:#245fe8}
+.cost-card h3{font-size:21px;font-weight:650;color:#172338}
+.cost-detail{font-size:17px;line-height:1.6;color:#59687d}
+.cost-value,.cost-card.blue .cost-value,.cost-card.red .cost-value{font-size:clamp(34px,2.45vw,47px);font-weight:700;letter-spacing:-.045em;color:#245fe8}
+.cost-unit{font-size:12px;color:#8a97a9;font-weight:600;letter-spacing:.08em}
+/* Code is deliberately the only dark surface */
+.global-layout{gap:16px}
+.code-panel{background:#111827;color:#eaf0fb;border-radius:13px;padding:23px 25px;box-shadow:none}
+.code-label{font-size:12px;font-weight:650;color:#9bbaff;letter-spacing:.13em}
+.code-panel pre{font-size:clamp(14.5px,.94vw,18px);line-height:1.54;color:#eef3fc}
+.global-aside .card{padding:20px 22px}
+.global-aside .card h3{font-size:22px;font-weight:650}
+.global-aside .card-body{font-size:18px;line-height:1.58}
+/* Takeaway */
+.takeaway-layout{gap:25px}
+.takeaway-roles{gap:12px}
+.takeaway-role{grid-template-columns:125px 1fr;gap:16px;padding:19px 22px;background:#f7f9fd;border:1px solid #e6ebf3;border-radius:12px}
+.takeaway-role b,.takeaway-role:nth-child(2) b,.takeaway-role:nth-child(3) b{font-size:25px;font-weight:650;color:#245fe8;letter-spacing:-.035em}
+.takeaway-role span{font-size:19px;font-weight:450;color:#344359;line-height:1.5}
+.refs-panel{padding:25px 28px;background:#fff;border:1px solid #e5eaf2;border-radius:12px}
+.refs-panel h3{font-size:21px;font-weight:650;color:#172338}
+.refs-panel ol{font-size:17px;line-height:1.8;color:#59687d}
+/* White navigation and clean overview */
+.controls{color:#25334a}
+.nav-btn{background:#fff;border:1px solid #dce4ef;color:#26364d;border-radius:8px;padding:9px 15px;font-size:13px;font-weight:600}
+.nav-btn:hover{background:#f3f7ff;border-color:#a9c2f5;transform:translateY(-1px)}
+.nav-btn:disabled{opacity:.35}
+.progress{height:3px;background:#e9edf4}
+.progress-fill{background:#245fe8}
+.slide-count{font-size:12px;color:#64748b;font-weight:600}
+.overview{background:rgba(255,255,255,.985);backdrop-filter:blur(10px)}
+.overview-head{color:#111827}
+.overview-head strong{font-size:23px;font-weight:650}
+.thumb{background:#fff;border:1px solid #e4eaf2;border-radius:11px;min-height:112px}
+.thumb:hover{border-color:#8eb0f5;transform:translateY(-2px)}
+.thumb b{color:#245fe8;font-weight:650}
+.thumb span{color:#172338;font-size:16px;font-weight:600}
+/* Mobile: generous reading size without squeezing */
+@media(max-width:760px){
+ body,.app{background:#fff!important}
+ .slide{background:#fff;padding:31px 22px 26px}
+ .slide-title{font-size:clamp(29px,7.8vw,39px);font-weight:650;line-height:1.22}
+ .slide-subtitle{font-size:18px;line-height:1.62;color:#526176}
+ .content{gap:16px;padding:22px 0 15px}
+ .card{padding:21px 20px 22px;background:#fff;border-color:#e5eaf2}
+ .card h3{font-size:21px;font-weight:650}
+ .card-body{font-size:18px;line-height:1.65;color:#35445a}
+ .banner{font-size:16px;line-height:1.62;padding:14px 16px}
+ .kicker{font-size:12px;font-weight:650}
+ .cover-title{font-size:clamp(49px,12vw,66px);font-weight:650;line-height:1.08}
+ .cover-sub{font-size:19px;line-height:1.62}
+ .cover-quote{font-size:17px;line-height:1.6}
+ .cover-cards .card h3{font-size:20px}.cover-cards .card-body{font-size:17px}
+ .model-flow{gap:7px}.model-node{padding:15px 17px}.model-node b{font-size:18px;font-weight:650}.model-node span{font-size:15px}
+ .model-arrow{font-size:18px}
+ .metric span{font-size:13px}.metric b{font-size:19px}
+ .compare-text{font-size:23px;font-weight:550}
+ .role strong{font-size:20px;font-weight:650}.role span{font-size:16px}
+ .pullquote{font-size:22px;font-weight:550}
+ .timeline-step h3{font-size:20px;font-weight:650}.timeline-step p{font-size:16px}
+ .cost-card h3{font-size:21px;font-weight:650}.cost-detail{font-size:17px}
+ .global-layout{grid-template-columns:1fr}.code-panel{padding:19px}.code-panel pre{font-size:14px;line-height:1.58}
+ .global-aside .card h3{font-size:20px;font-weight:650}.global-aside .card-body{font-size:17px}
+ .takeaway-role{grid-template-columns:100px 1fr;padding:16px}.takeaway-role b{font-size:22px;font-weight:650}.takeaway-role span{font-size:17px}
+ .refs-panel ol{font-size:16px}
+ .controls{background:#fff;border-top:1px solid #e6ebf2;box-shadow:0 -5px 20px rgba(15,31,58,.04)}
+ .nav-btn{font-size:12px;background:#fff;color:#26364d;border-color:#dce4ef}
+ .slide-foot{color:#8b97a8}
+ .stage{border:0}
+}
+@media(min-width:761px) and (max-height:760px){
+ .slide-title{font-size:clamp(30px,2.2vw,42px);font-weight:650}
+ .slide-subtitle{font-size:clamp(17px,1.15vw,21px)}
+ .card-body{font-size:clamp(17px,.98vw,19px)}
+ .cards-grid.six .card{padding:15px 18px}
+ .cards-grid.six .card h3{font-size:clamp(18px,1.18vw,21px)}
+ .cards-grid.six .card-body{font-size:clamp(16px,.98vw,18px);line-height:1.48}
+ .banner{font-size:clamp(15px,.98vw,18px);padding:10px 16px}
+}
+
 </style>
 </head>
 <body>
@@ -185,7 +357,7 @@ button{font:inherit}
   </nav>
 </div>
 <script>
-const data=[{"n":"","k":"10분 발표 · 실전 적용 중심","t":"생성은 LLM,<br><em>판단은 Decision</em>","sub":"Gemini Decision 2로 바꾸는 코딩 · 의학 논문 · 검사결과 검증 · 에이전틱 검수","kind":"cover","cards":[["생성형 LLM","설계 · 코드 · 문장 · 수정","teal"],["Decision 2","분류 · 채점 · 적합성 · 라우팅","blue"],["검증 도구 + 사람","테스트 · 근거 확인 · 최종 승인","amber"]],"quote":"핵심 질문: “만드는 모델”만큼 “검수하는 구조”도 중요하지 않은가?","foot":"2026.12.20 기준 공개 문서 확인"},{"n":"01 · 모델 소개","t":"Gemini Decision 2란? Gemini 기반의 전문화된 판단 모델","sub":"전통적인 결정트리나 회귀식 모델이 아니라, Gemini의 멀티모달 처리 기반으로 입력을 이해하고 정해진 판단 질문에 대한 확률을 직접 산출하는 신경망 모델이다.","kind":"model","cards":[["전통적 머신러닝과 차이","결정트리·랜덤포레스트·선형회귀처럼 고정된 수치 특징값에 의존하는 모델과 달리, Gemini 기반의 멀티모달 신경망이다.","teal"],["판단 경로","다음 단어를 순차 생성하지 않는다. 공통 입력을 한 번 처리해 여러 판단 질문을 동시에 평가한다.","blue"],["출력 방식","Yes/No · Choice · Score 질문에 확률과 confidence를 구조화해 반환한다. 자유 문장 생성은 하지 않는다.","amber"]],"metrics":[["최대 질문","1,000개"],["문맥","256K 토큰"],["출력 토큰","0개"],["입력 가격","$0.10 / 1M 토큰"]],"banner":"‘마지막 작문층을 분류기로 교체했다’는 설명은 기능을 이해하기 위한 비유로는 유용하다. 다만 Google은 마지막 출력층의 교체 여부나 분류 헤드의 구체적인 내부 구성을 공개적으로 확인해 주지 않았다. 따라서 발표에서는 이를 확정된 내부 구조가 아닌 ‘분류기와 유사한 판단 출력 경로’로 표현한다.","foot":"공식 확인: Gemini native multimodal architecture · single-pass scoring · 비자동회귀 방식 · 확률 기반 구조화 출력\n자료: Google, Gemini Decision 2 발표 (2026-12-15), Gemini Decisions API Overview"},{"n":"02 · 핵심 관점","t":"Decision은 “이진분류 전용 모델”이 아니다","sub":"코딩과 글쓰기 안에도 수많은 작은 판단이 숨어 있다.","kind":"compare","left":["흔한 오해","“참·거짓만 고르는 모델이니 시험 채점이나 단순 분류에만 쓸 수 있다.”"],"right":["실제 관점","일반 작업에도 누락 여부 · 적합성 · 위험도 · 우선순위 · 품질 점수 판단이 반복된다."],"cards":[["일반 LLM","만들고 설명한다","teal"],["Decision","기준별로 평가한다","blue"],["검증 도구","실제 실행과 수치를 확인한다","amber"]],"quote":"“코딩·논문 작성은 생성 작업이면서 동시에 <em>수많은 판단 작업의 집합</em>이다.”","foot":"Google DeepMind, Gemini Decision 2 발표 (2026-12-15)"},{"n":"03 · 사례 1 / 일반 코딩","t":"데이터 분석 파이프라인을 만들 때, 생성보다 검수가 중요하다","sub":"LLM은 파이프라인을 구현하고, Decision은 의미적 품질을 평가하며, 검증 코드는 실제 데이터 무결성을 확인한다.","cards":[["일반 LLM이 구현","Python + SQL 데이터 분석 파이프라인<br>API / DB / CSV 데이터 수집<br>스키마 통일 및 타입 변환<br>결측치·중복·이상치 처리<br>조인·집계·파생 변수 생성<br>지표 계산, 시각화 및 리포트","teal"],["Decision이 의미를 평가","원천 스키마와 요구사항이 일치하는가?<br>날짜·시간대·단위가 혼용될 위험은?<br>조인으로 행이 누락·급증할 가능성은?<br>변환 규칙이 업무 정의와 일치하는가?<br>필수 필터·지표·출력 항목이 빠졌는가?","blue"],["검증 코드가 실제 확인","스키마 / 데이터 계약 검사<br>행 수·합계·범위·널 비율 검증<br>중복 키 및 참조 무결성 검사<br>단위·통합 테스트와 재계산<br>실행 로그 및 성능 프로파일링","amber"]],"banner":"Decision은 데이터 프로파일러가 아니다. 실제 결측·중복·합계는 검증 코드로 확인한다.","pills":["데이터 수집","정제","변환","분석","시각화","리포트"]},{"n":"04 · 사례 2 / 의학 논문","t":"의학 논문 검수: “그럴듯한 글”과 “근거가 맞는 글”은 다르다","sub":"Decision은 원고의 품질 기준을 일괄 평가하고, LLM과 외부 데이터가 문제를 확인한다.","cards":[["원고 생성","예: 유전검사 또는 NGS 주제의 리뷰 논문<br>문헌을 종합해 초안 작성<br>목차와 문단 구성<br>표·그림 설명<br>한계와 결론 서술","teal"],["Decision 일괄 검수","필수 목차 / 핵심 주제 누락?<br>통계 용어와 결론의 불일치?<br>인과관계 과잉 해석?<br>문단·용어 중복?<br>근거 수준을 과장했는가?<br>제한점과 반대 근거를 다뤘는가?","blue"],["추가 검증과 수정","PubMed / Crossref: 문헌·DOI 존재<br>원문: 인용 주장의 실제 일치<br>통계 코드: 수치 재계산<br>LLM: 문제 문단 수정<br>전문의: 최종 해석과 승인","amber"]],"banner":"임상적 최종 판단 · ACMG 분류 · 환자별 권고를 Decision 확률만으로 자동 확정하지 않는다.","foot":"원칙: AI 평가 결과는 문헌 원문·계산 결과·전문가 검토로 교차 확인"},{"n":"05 · 사례 3 / 진단검사의학","t":"검사 결과 해석: 누락·불일치·보고서 오류를 다중 기준으로 검수","sub":"Decision은 결과 해석의 완결성과 내부 일관성을 평가하고, 수치·참고범위·임상 판단은 검증된 시스템과 전문의가 확인한다.","cards":[["입력 자료","CBC / chemistry / immunoassay<br>검사실 참고범위·단위·검체 정보<br>이전 결과와 delta check<br>검사 장비 flag 및 QC 상태<br>의뢰 정보와 보고서 초안","teal"],["Decision 평가 질문","필수 검사 항목·단위가 누락됐는가?<br>참고범위와 결과 단위가 일치하는가?<br>이전 결과와 유의한 불일치가 있는가?<br>장비 flag와 보고서 해석이 충돌하는가?<br>결론이 제시된 결과를 과도하게 단정하는가?","blue"],["독립 검증 및 전문의 확인","수치·단위·참고범위: LIS/검증 코드<br>QC·장비 flag: 원천 장비 데이터<br>delta check: 사전 정의된 규칙<br>임상적 의미·추가검사 권고: 전문의<br>Decision은 보조 검수 계층으로 사용","amber"]],"banner":"환자 식별정보·민감 검사정보를 승인되지 않은 외부 API에 전송하지 않는다. Decision 확률로 진단이나 최종 보고를 자동 확정하지 않는다.","foot":"적용 예: 검사결과 보고서 QA · delta check 검토 보조 · 결과 해석의 내부 일관성 점검"},{"n":"06 · 사례 4 / 에이전틱 작업","t":"에이전트의 “완료” 선언을 검증 가능한 게이트로 바꾼다","sub":"계획 → 실행 → 증거 → 판정 → 수정의 반복 루프에 Decision을 넣는다.","kind":"timeline","steps":[["01","계획","요구사항과 완료 조건을 구조화"],["02","실행","파일 수정, 도구 호출, 테스트 실행"],["03","증거 수집","diff, 로그, 테스트 결과, 산출물"],["04","판정","누락·불일치·위험·완료 여부 평가"],["05","분기","통과: 다음 단계 / 미달: 수정 요청"]],"cards":[["수정 후 재평가","변경된 항목과 영향을 받는 기준만 재평가","teal"],["호출 시점 최적화","무작정 매 단계마다 호출하지 않고, 작업 단위가 완성되거나 상태가 바뀌었을 때 평가","blue"]],"foot":"Antigravity MCP / Rules 문서 · Gemini Decisions API"},{"n":"07 · 토큰 비용","t":"토큰 절감은 “반복 입력”에서 가장 크게 발생한다","sub":"80개 기준을 24K 토큰짜리 동일 문서에 적용하는 가정 예시.","kind":"cost","pills":["공유 원문 24,000 tokens","기준 80개","기준별 지시 100 tokens","LLM 설명 출력 100 tokens/기준"],"costs":[["일반 LLM · 기준별 80회","입력: 80 × (24,000 + 100)<br>출력: 80 × 100","1,936,000","red"],["일반 LLM · 한 번에 묶기","입력: 24,000 + 8,000<br>출력: 8,000","40,000","blue"],["Decision · 한 번에 평가","입력: 24,000 + 8,000<br>출력: 0","32,000","teal"]],"metrics":[["98.35% 절감","반복 호출 대비 · 토큰 기준"],["20% 절감","일반 LLM 일괄 평가 대비"],["약 $0.0032","Decision 입력 32K × $0.10 / 1M"]],"foot":"설명용 가정: 실제 토큰은 토크나이저·프롬프트·출력 길이·캐시·요금제에 따라 달라짐. LLM도 일괄 평가하면 반복 입력을 피할 수 있다.\n가격 기준: Google 공식 Gemini Decision 2 발표 (2026-12-15)"},{"n":"08 · 권장 아키텍처","t":"모든 작업을 생성 · 판단 · 검증으로 분해한다","sub":"각 단계에 가장 적합한 도구를 배치하고, 판단·평가에는 Decision을 우선 결합한다.","cards":[["생성형 LLM","이해 · 기획<br>설계 · 작성<br>코드와 문장 생성<br>문제 수정 · 설명","teal"],["Decision","기준 적합성 · 누락 평가<br>내부 일관성 · 위험도 판단<br>다중 기준 일괄 채점<br>통과 / 보류 / 재검토 라우팅","blue"],["검증 도구","테스트 · 컴파일<br>정적 분석 · 계산<br>스키마 · 데이터 대조<br>성능 측정","amber"],["외부 근거 / 사람","문헌 원문 확인<br>최신 사실 확인<br>권한·보안 통제<br>전문가 최종 승인","red"]],"banner":"생성은 일반 LLM, 의미적 판단·평가는 Decision 우선, 실제 사실·수치는 검증 도구로 확인","foot":"설계 원칙: 업무별 적합 도구 사용 · 확률 판단을 실행 증거로 오인하지 않기"},{"n":"09 · 실전 적용","t":"Antigravity에서는 API를 MCP 도구로 연결하고, 전역 규칙으로 호출 원칙을 정한다","sub":"AGENTS.md만으로 모델이 생기는 것은 아니다. 실제 API 연결과 행동 규칙이 모두 필요하다.","cards":[["01 · API 키","AI Studio에서 Gemini API 키 발급<br>비밀정보는 환경변수에 저장","teal"],["02 · MCP 브리지","Python/Node MCP 도구가 Decisions API를 호출하도록 구성","blue"],["03 · 전역 설정","~/.gemini/config/mcp_config.json<br>~/.gemini/AGENTS.md","amber"],["04 · 운영 지침","검수 기준 정의 → 일괄 평가<br>미달 항목만 LLM 수정 → 재검수","red"]],"pills":["AI Studio API Keys","Decisions API 문서","Antigravity MCP 문서"],"banner":"무료 티어의 데이터 처리 조건을 확인하고, 환자 식별정보·민감 유전정보·비공개 자료는 승인된 환경 외부로 보내지 않는다.","foot":"공식 설정 경로: Antigravity Customization Discovery / MCP"},{"n":"10 · 전역 지침의 핵심","t":"모든 작업을 분해하고, 판단·평가에는 Decision을 최우선 결합한다","sub":"AGENTS.md의 핵심은 모델 선택 원칙이다: 생성은 일반 LLM, 기준 기반 판단은 Decision 우선, 사실 검증은 전용 도구.","kind":"global","code":"[GLOBAL RULE — Generate / Decide / Verify]\n1. 모든 유의미한 작업을 생성 / 판단 / 검증의 의미 있는 단계로 분해한다.\n2. 생성(설계·설명·코드·문장·요약·수정)은 일반 LLM이 주도한다.\n3. 각 단계에서 누락·요건 충족·분류·우선순위·위험·일관성 질문을 추출한다.\n4. 명시적 기준으로 평가할 수 있으면 Gemini Decision 2를 최우선 결합한다.\n5. 다수 기준·다수 산출물은 동일 입력을 공유해 한 번에 묶어 평가한다.\n6. 의미적 적합성·내부 일관성·보고서 품질의 검증도 Decision 우선 평가한다.\n7. 실제 수치·계산·실행·컴파일·스키마 검사는 결정론적 도구로 독립 검증한다.\n8. Decision 확률은 추정치다. 사실 증명·테스트 통과·임상 판단으로 간주하지 않는다.\n9. 실패·저신뢰·도구 간 불일치 항목만 근거를 추적해 LLM이 수정하고 재평가한다.\n10. 평가 기준이 불명확하거나 이점이 작으면 억지로 호출하지 않는다.\n11. MCP 미연결 시 사용했다고 주장하지 말고, 실제 호출·결과·사용량을 기록한다.\n12. 환자정보·유전정보·비밀자료는 승인된 보안 환경 밖으로 전송하지 않는다.","cards":[["Decision 우선 결합","“필수 항목과 단계가 모두 충족됐는가?”<br>“보고서 해석이 장비 flag와 일치하는가?”<br>“근거 수준보다 결론이 과장됐는가?”","blue"],["전용 도구로 검증","“합계와 단위가 실제로 맞는가?”<br>“코드가 실행되고 테스트가 통과하는가?”<br>“원천 데이터와 보고 값이 일치하는가?”","amber"]],"foot":"전역 규칙 경로 및 MCP 구성: Google Antigravity 공식 문서"},{"n":"11 · 운영 원칙","t":"확률은 편리하지만, 검증을 대체하지 않는다","sub":"특히 의료·보안·재무·비가역 작업에는 별도의 안전장치를 둔다.","cards":[["확률 보정","0.95는 “정답률 95% 보장”이 아니다. 실제 라벨 데이터로 기준별 정확도·민감도·특이도·보정을 확인한다.","teal"],["근거 추적","평가 결과에 원문 위치·파일·로그·문헌 ID를 연결한다. 점수만 남기지 않는다.","blue"],["독립 검증","컴파일·실행·수치 계산·문헌 원문 확인은 각각의 도구로 검증한다.","amber"],["민감정보 보호","무료 티어 사용 조건과 데이터 처리 정책 확인. 환자 식별정보·유전정보 전송 금지.","red"],["사람의 승인","임상 해석, ACMG 분류, 환자 권고, 보안 예외는 전문가 승인 유지.","red"],["선택적 재검수","변경이 없는 입력을 반복 평가하지 않는다. 상태 변화·수정 후 관련 기준만 재평가.","teal"]],"foot":"API 기능·데이터 처리 조건은 최신 공식 문서와 계정별 약관 확인"},{"n":"TAKEAWAY","t":"모든 업무를 생성 · 판단 · 검증으로 분해하라","sub":"생성은 일반 LLM이, 기준 기반 판단은 Decision이, 사실 검증은 전용 도구와 사람이 맡는다.","kind":"takeaway","cards":[["생성","LLM이 만들고 설명한다","blue"],["판단","Decision이 기준별로 평가한다","teal"],["검증","도구와 사람이 사실·실행을 확인한다","amber"]],"refs":["Gemini Decision 2 공식 발표","Decisions API 개발자 문서","Gemini Decisions API 소개","Antigravity 전역 규칙 탐색","Antigravity MCP 설정","AI Studio API 키"],"banner":"실제 업무 하나를 골라 기존 방식과 정확도 · 토큰 · 수정 효율을 비교한다.","foot":"기준일: 2026-12-20 · 공식 발표/문서 기준　|　적용 예시는 다음 장"},{"n":"13 · 진단검사의학 적용 영역","t":"Decision을 결합하기 좋은 검사실 업무","sub":"정답 수치 자체를 계산시키기보다, SOP·검사정보·결과·보고서 사이의 누락과 모순을 기준별로 평가한다.","cards":[["검체 적합성 · 전처리","검체 종류·튜브·량·운송·보관 조건과 용혈·지질·황달 지표가 SOP의 접수·거부 기준에 맞는지 검수","blue"],["혈액학 · delta check","CBC flag, 이전 결과 변화, 도말 재검 기준, 형태학 코멘트와 최종 보고서 해석의 모순 검수","teal"],["생화학 · 면역검사","단위·참고범위·연령/성별 조건·critical value, 희석·재검 설명이 검사실 규칙에 맞는지 검수","amber"],["응고 · 미생물 검사","PT/INR·aPTT 해석, 배양 균종·감수성 결과, 선택 보고 문구와 breakpoint 버전 누락 검수","red"],["정도관리 · 검사법 검증","QC 이상 조치 기록, Westgard rule 대응, 정밀도·직선성·비교 평가 보고서의 필수 항목 검수","teal"],["분자유전 · NGS · NIPS","QC 지표·coverage·ACMG 근거·표현형·VUS·fetal fraction과 최종 보고서의 누락·불일치 검수","blue"]],"banner":"실제 수치·delta 계산·QC 판정·breakpoint 적용·variant annotation은 검증된 LIS/분석 소프트웨어/코드가 수행하고, Decision은 의미적 QA와 기준 충족 여부를 보조 평가한다. 최종 승인과 임상적 책임은 전문의에게 있다.","foot":"현장 적용 전: 검사실 SOP·검증 기준·기관 보안 정책에 맞춘 로컬 평가 데이터로 성능 확인"}];
+const data=[{"n":"","k":"10분 발표 · 실전 적용 중심","t":"생성은 LLM,<br><em>판단은 Decision</em>","sub":"Gemini Decision 2로 바꾸는 코딩 · 의학 논문 · 검사결과 검증 · 에이전틱 검수","kind":"cover","cards":[["생성형 LLM","설계 · 코드 · 문장 · 수정","teal"],["Decision 2","분류 · 채점 · 적합성 · 라우팅","blue"],["검증 도구 + 사람","테스트 · 근거 확인 · 최종 승인","amber"]],"quote":"핵심 질문: “만드는 모델”만큼 “검수하는 구조”도 중요하지 않은가?","foot":"2026.12.20 기준 공개 문서 확인"},{"n":"01 · 모델 소개","t":"Gemini Decision 2란? Gemini 기반의 전문화된 판단 모델","sub":"전통적인 결정트리나 회귀식 모델이 아니라, Gemini의 멀티모달 처리 기반으로 입력을 이해하고 정해진 판단 질문에 대한 확률을 직접 산출하는 신경망 모델이다.","kind":"model","cards":[["전통적 머신러닝과 차이","결정트리·랜덤포레스트·선형회귀처럼 고정된 수치 특징값에 의존하는 모델과 달리, Gemini 기반의 멀티모달 신경망이다.","teal"],["판단 경로","다음 단어를 순차 생성하지 않는다. 공통 입력을 한 번 처리해 여러 판단 질문을 동시에 평가한다.","blue"],["출력 방식","Yes/No · Choice · Score 질문에 확률과 confidence를 구조화해 반환한다. 자유 문장 생성은 하지 않는다.","amber"]],"metrics":[["최대 질문","1,000개"],["문맥","256K 토큰"],["출력 토큰","0개"],["입력 가격","$0.10 / 1M 토큰"]],"banner":"‘마지막 작문층을 분류기로 교체했다’는 설명은 기능을 이해하기 위한 비유로는 유용하다. 다만 Google은 마지막 출력층의 교체 여부나 분류 헤드의 구체적인 내부 구성을 공개적으로 확인해 주지 않았다. 따라서 발표에서는 이를 확정된 내부 구조가 아닌 ‘분류기와 유사한 판단 출력 경로’로 표현한다.","foot":"공식 확인: Gemini native multimodal architecture · single-pass scoring · 비자동회귀 방식 · 확률 기반 구조화 출력\n자료: Google, Gemini Decision 2 발표 (2026-12-15), Gemini Decisions API Overview"},{"n":"02 · 핵심 관점","t":"Decision은 “이진분류 전용 모델”이 아니다","sub":"코딩과 글쓰기 안에도 수많은 작은 판단이 숨어 있다.","kind":"compare","left":["흔한 오해","“참·거짓만 고르는 모델이니 시험 채점이나 단순 분류에만 쓸 수 있다.”"],"right":["실제 관점","일반 작업에도 누락 여부 · 적합성 · 위험도 · 우선순위 · 품질 점수 판단이 반복된다."],"cards":[["일반 LLM","만들고 설명한다","teal"],["Decision","기준별로 평가한다","blue"],["검증 도구","실제 실행과 수치를 확인한다","amber"]],"quote":"“코딩·논문 작성은 생성 작업이면서 동시에 <em>수많은 판단 작업의 집합</em>이다.”","foot":"Google DeepMind, Gemini Decision 2 발표 (2026-12-15)"},{"n":"03 · 사례 1 / 일반 코딩","t":"데이터 분석 파이프라인을 만들 때, 생성보다 검수가 중요하다","sub":"LLM은 파이프라인을 구현하고, Decision은 의미적 품질을 평가하며, 검증 코드는 실제 데이터 무결성을 확인한다.","cards":[["일반 LLM이 구현","Python + SQL 데이터 분석 파이프라인<br>API / DB / CSV 데이터 수집<br>스키마 통일 및 타입 변환<br>결측치·중복·이상치 처리<br>조인·집계·파생 변수 생성<br>지표 계산, 시각화 및 리포트","teal"],["Decision이 의미를 평가","원천 스키마와 요구사항이 일치하는가?<br>날짜·시간대·단위가 혼용될 위험은?<br>조인으로 행이 누락·급증할 가능성은?<br>변환 규칙이 업무 정의와 일치하는가?<br>필수 필터·지표·출력 항목이 빠졌는가?","blue"],["검증 코드가 실제 확인","스키마 / 데이터 계약 검사<br>행 수·합계·범위·널 비율 검증<br>중복 키 및 참조 무결성 검사<br>단위·통합 테스트와 재계산<br>실행 로그 및 성능 프로파일링","amber"]],"banner":"Decision은 데이터 프로파일러가 아니다. 실제 결측·중복·합계는 검증 코드로 확인한다.","pills":["데이터 수집","정제","변환","분석","시각화","리포트"]},{"n":"04 · 사례 2 / 의학 논문","t":"의학 논문 검수: “그럴듯한 글”과 “근거가 맞는 글”은 다르다","sub":"Decision은 원고의 품질 기준을 일괄 평가하고, LLM과 외부 데이터가 문제를 확인한다.","cards":[["원고 생성","예: 유전검사 또는 NGS 주제의 리뷰 논문<br>문헌을 종합해 초안 작성<br>목차와 문단 구성<br>표·그림 설명<br>한계와 결론 서술","teal"],["Decision 일괄 검수","필수 목차 / 핵심 주제 누락?<br>통계 용어와 결론의 불일치?<br>인과관계 과잉 해석?<br>문단·용어 중복?<br>근거 수준을 과장했는가?<br>제한점과 반대 근거를 다뤘는가?","blue"],["추가 검증과 수정","PubMed / Crossref: 문헌·DOI 존재<br>원문: 인용 주장의 실제 일치<br>통계 코드: 수치 재계산<br>LLM: 문제 문단 수정<br>전문의: 최종 해석과 승인","amber"]],"banner":"임상적 최종 판단 · ACMG 분류 · 환자별 권고를 Decision 확률만으로 자동 확정하지 않는다.","foot":"원칙: AI 평가 결과는 문헌 원문·계산 결과·전문가 검토로 교차 확인"},{"n":"05 · 사례 3 / 진단검사의학","t":"검사 결과 해석: 누락·불일치·보고서 오류를 다중 기준으로 검수","sub":"Decision은 결과 해석의 완결성과 내부 일관성을 평가하고, 수치·참고범위·임상 판단은 검증된 시스템과 전문의가 확인한다.","cards":[["입력 자료","CBC / chemistry / immunoassay<br>검사실 참고범위·단위·검체 정보<br>이전 결과와 delta check<br>검사 장비 flag 및 QC 상태<br>의뢰 정보와 보고서 초안","teal"],["Decision 평가 질문","필수 검사 항목·단위가 누락됐는가?<br>참고범위와 결과 단위가 일치하는가?<br>이전 결과와 유의한 불일치가 있는가?<br>장비 flag와 보고서 해석이 충돌하는가?<br>결론이 제시된 결과를 과도하게 단정하는가?","blue"],["독립 검증 및 전문의 확인","수치·단위·참고범위: LIS/검증 코드<br>QC·장비 flag: 원천 장비 데이터<br>delta check: 사전 정의된 규칙<br>임상적 의미·추가검사 권고: 전문의<br>Decision은 보조 검수 계층으로 사용","amber"]],"banner":"환자 식별정보·민감 검사정보를 승인되지 않은 외부 API에 전송하지 않는다. Decision 확률로 진단이나 최종 보고를 자동 확정하지 않는다.","foot":"적용 예: 검사결과 보고서 QA · delta check 검토 보조 · 결과 해석의 내부 일관성 점검"},{"n":"06 · 사례 4 / 에이전틱 작업","t":"에이전트의 “완료” 선언을 검증 가능한 게이트로 바꾼다","sub":"계획 → 실행 → 증거 → 판정 → 수정의 반복 루프에 Decision을 넣는다.","kind":"timeline","steps":[["01","계획","요구사항과 완료 조건을 구조화"],["02","실행","파일 수정, 도구 호출, 테스트 실행"],["03","증거 수집","diff, 로그, 테스트 결과, 산출물"],["04","판정","누락·불일치·위험·완료 여부 평가"],["05","분기","통과: 다음 단계 / 미달: 수정 요청"]],"cards":[["수정 후 재평가","변경된 항목과 영향을 받는 기준만 재평가","teal"],["호출 시점 최적화","무작정 매 단계마다 호출하지 않고, 작업 단위가 완성되거나 상태가 바뀌었을 때 평가","blue"]],"foot":"Antigravity MCP / Rules 문서 · Gemini Decisions API"},{"n":"07 · 토큰 비용","t":"토큰 절감은 “반복 입력”에서 가장 크게 발생한다","sub":"80개 기준을 24K 토큰짜리 동일 문서에 적용하는 가정 예시.","kind":"cost","pills":["공유 원문 24,000 tokens","기준 80개","기준별 지시 100 tokens","LLM 설명 출력 100 tokens/기준"],"costs":[["일반 LLM · 기준별 80회","입력: 80 × (24,000 + 100)<br>출력: 80 × 100","1,936,000","red"],["일반 LLM · 한 번에 묶기","입력: 24,000 + 8,000<br>출력: 8,000","40,000","blue"],["Decision · 한 번에 평가","입력: 24,000 + 8,000<br>출력: 0","32,000","teal"]],"metrics":[["98.35% 절감","반복 호출 대비 · 토큰 기준"],["20% 절감","일반 LLM 일괄 평가 대비"],["약 $0.0032","Decision 입력 32K × $0.10 / 1M"]],"foot":"설명용 가정: 실제 토큰은 토크나이저·프롬프트·출력 길이·캐시·요금제에 따라 달라짐. LLM도 일괄 평가하면 반복 입력을 피할 수 있다.\n가격 기준: Google 공식 Gemini Decision 2 발표 (2026-12-15)"},{"n":"08 · 권장 아키텍처","t":"모든 작업을 생성 · 판단 · 검증으로 분해한다","sub":"각 단계에 가장 적합한 도구를 배치하고, 판단·평가에는 Decision을 우선 결합한다.","cards":[["생성형 LLM","이해 · 기획<br>설계 · 작성<br>코드와 문장 생성<br>문제 수정 · 설명","teal"],["Decision","기준 적합성 · 누락 평가<br>내부 일관성 · 위험도 판단<br>다중 기준 일괄 채점<br>통과 / 보류 / 재검토 라우팅","blue"],["검증 도구","테스트 · 컴파일<br>정적 분석 · 계산<br>스키마 · 데이터 대조<br>성능 측정","amber"],["외부 근거 / 사람","문헌 원문 확인<br>최신 사실 확인<br>권한·보안 통제<br>전문가 최종 승인","red"]],"banner":"생성은 일반 LLM, 의미적 판단·평가는 Decision 우선, 실제 사실·수치는 검증 도구로 확인","foot":"설계 원칙: 업무별 적합 도구 사용 · 확률 판단을 실행 증거로 오인하지 않기"},{"n":"09 · 실전 적용","t":"Antigravity에서는 API를 MCP 도구로 연결하고, 전역 규칙으로 호출 원칙을 정한다","sub":"AGENTS.md만으로 모델이 생기는 것은 아니다. 실제 API 연결과 행동 규칙이 모두 필요하다.","cards":[["01 · API 키","AI Studio에서 Gemini API 키 발급<br>비밀정보는 환경변수에 저장","teal"],["02 · MCP 브리지","Python/Node MCP 도구가 Decisions API를 호출하도록 구성","blue"],["03 · 전역 설정","~/.gemini/config/mcp_config.json<br>~/.gemini/AGENTS.md","amber"],["04 · 운영 지침","검수 기준 정의 → 일괄 평가<br>미달 항목만 LLM 수정 → 재검수","red"]],"pills":["AI Studio API Keys","Decisions API 문서","Antigravity MCP 문서"],"banner":"무료 티어의 데이터 처리 조건을 확인하고, 환자 식별정보·민감 유전정보·비공개 자료는 승인된 환경 외부로 보내지 않는다.","foot":"공식 설정 경로: Antigravity Customization Discovery / MCP"},{"n":"10 · 전역 지침의 핵심","t":"모든 작업을 분해하고, 판단·평가에는 Decision을 최우선 결합한다","sub":"AGENTS.md의 핵심은 모델 선택 원칙이다: 생성은 일반 LLM, 기준 기반 판단은 Decision 우선, 사실 검증은 전용 도구.","kind":"global","code":"[GLOBAL RULE — Generate / Decide / Verify]\n1. 모든 유의미한 작업을 생성 / 판단 / 검증의 의미 있는 단계로 분해한다.\n2. 생성(설계·설명·코드·문장·요약·수정)은 일반 LLM이 주도한다.\n3. 각 단계에서 누락·요건 충족·분류·우선순위·위험·일관성 질문을 추출한다.\n4. 명시적 기준으로 평가할 수 있으면 Gemini Decision 2를 최우선 결합한다.\n5. 다수 기준·다수 산출물은 동일 입력을 공유해 한 번에 묶어 평가한다.\n6. 의미적 적합성·내부 일관성·보고서 품질의 검증도 Decision 우선 평가한다.\n7. 실제 수치·계산·실행·컴파일·스키마 검사는 결정론적 도구로 독립 검증한다.\n8. Decision 확률은 추정치다. 사실 증명·테스트 통과·임상 판단으로 간주하지 않는다.\n9. 실패·저신뢰·도구 간 불일치 항목만 근거를 추적해 LLM이 수정하고 재평가한다.\n10. 평가 기준이 불명확하거나 이점이 작으면 억지로 호출하지 않는다.\n11. MCP 미연결 시 사용했다고 주장하지 말고, 실제 호출·결과·사용량을 기록한다.\n12. 환자정보·유전정보·비밀자료는 승인된 보안 환경 밖으로 전송하지 않는다.","cards":[["Decision 우선 결합","“필수 항목과 단계가 모두 충족됐는가?”<br>“보고서 해석이 장비 flag와 일치하는가?”<br>“근거 수준보다 결론이 과장됐는가?”","blue"],["전용 도구로 검증","“합계와 단위가 실제로 맞는가?”<br>“코드가 실행되고 테스트가 통과하는가?”<br>“원천 데이터와 보고 값이 일치하는가?”","amber"]],"foot":"전역 규칙 경로 및 MCP 구성: Google Antigravity 공식 문서"},{"n":"11 · 운영 원칙","t":"확률은 편리하지만, 검증을 대체하지 않는다","sub":"특히 의료·보안·재무·비가역 작업에는 별도의 안전장치를 둔다.","cards":[["확률 보정","0.95는 “정답률 95% 보장”이 아니다. 실제 라벨 데이터로 기준별 정확도·민감도·특이도·보정을 확인한다.","teal"],["근거 추적","평가 결과에 원문 위치·파일·로그·문헌 ID를 연결한다. 점수만 남기지 않는다.","blue"],["독립 검증","컴파일·실행·수치 계산·문헌 원문 확인은 각각의 도구로 검증한다.","amber"],["민감정보 보호","무료 티어 사용 조건과 데이터 처리 정책 확인. 환자 식별정보·유전정보 전송 금지.","red"],["사람의 승인","임상 해석, ACMG 분류, 환자 권고, 보안 예외는 전문가 승인 유지.","red"],["선택적 재검수","변경이 없는 입력을 반복 평가하지 않는다. 상태 변화·수정 후 관련 기준만 재평가.","teal"]],"foot":"API 기능·데이터 처리 조건은 최신 공식 문서와 계정별 약관 확인"},{"n":"TAKEAWAY","t":"모든 업무를 생성 · 판단 · 검증으로 분해하라","sub":"생성은 일반 LLM이, 기준 기반 판단은 Decision이, 사실 검증은 전용 도구와 사람이 맡는다.","kind":"takeaway","cards":[["생성","LLM이 만들고 설명한다","blue"],["판단","Decision이 기준별로 평가한다","teal"],["검증","도구와 사람이 사실·실행을 확인한다","amber"]],"refs":["Gemini Decision 2 공식 발표","Decisions API 개발자 문서","Gemini Decisions API 소개","Antigravity 전역 규칙 탐색","Antigravity MCP 설정","AI Studio API 키"],"banner":"실제 업무 하나를 골라 기존 방식과 정확도 · 토큰 · 수정 효율을 비교한다.","foot":"기준일: 2026-12-20 · 공식 발표/문서 기준　|　적용 예시는 다음 장"},{"n":"13 · 진단검사의학 적용 영역","t":"Decision을 결합하기 좋은 검사실 업무","sub":"정답 수치 자체를 계산시키기보다, SOP·검사정보·결과·보고서 사이의 누락과 모순을 기준별로 평가한다.","cards":[["검체 적합성 · 전처리","검체 종류·튜브·량·운송·보관·용혈/지질/황달 지표가 SOP의 접수·거부 기준에 맞는지, 누락된 확인 항목이 있는지 평가","blue"],["혈액학 · delta check","CBC 장비 flag, 이전 결과 변화, 도말 재검 기준, 형태학 코멘트와 최종 보고서 해석이 서로 모순되지 않는지 평가","teal"],["생화학 · 면역검사","단위·참고범위·연령/성별 조건·critical value 코멘트·희석/재검 설명이 결과 및 검사실 규칙과 일치하는지 평가","amber"],["응고 · 미생물 검사","PT/INR·aPTT 등 결과와 해석 코멘트의 정합성, 배양 균종·감수성 결과·선택 보고 문구·breakpoint 버전 표기의 누락을 평가","red"],["정도관리 · 검사법 검증","QC 이상 사건의 요약과 조치 기록 완결성, Westgard rule 대응 문서, 정밀도·직선성·비교 평가 보고서의 필수 항목과 논리 일관성 평가","teal"],["분자유전 · NGS · NIPS","QC 지표·coverage·변이표·ACMG 근거 코드·표현형 연계·VUS 설명·fetal fraction 등 필수 지표와 최종 보고서의 일관성 및 누락 평가","blue"]],"banner":"실제 수치·delta 계산·QC 판정·breakpoint 적용·variant annotation은 검증된 LIS/분석 소프트웨어/코드가 수행하고, Decision은 의미적 QA와 기준 충족 여부를 보조 평가한다. 최종 승인과 임상적 책임은 전문의에게 있다.","foot":"현장 적용 전: 검사실 SOP·검증 기준·기관 보안 정책에 맞춘 로컬 평가 데이터로 성능 확인"}];
 const stage=document.getElementById('stage');
 const esc=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const rich=s=>String(s??'').replace(/\n/g,'<br>');
@@ -206,7 +378,7 @@ function coverMarkup(s){return `<div class="cover-layout"><div><div class="cover
 function slideMarkup(s,i){let content='';switch(s.kind){case'cover':content=coverMarkup(s);break;case'model':content=modelMarkup(s);break;case'compare':content=compareMarkup(s);break;case'timeline':content=timelineMarkup(s);break;case'cost':content=costMarkup(s);break;case'global':content=globalMarkup(s);break;case'takeaway':content=takeawayMarkup(s);break;default:content=cardsMarkup(s.cards,s.cards?.length===6?'six':s.cards?.length===4?'four':'')+metricsMarkup(s.metrics)+bannerMarkup(s.banner)+pillsMarkup(s.pills)}
 const title=s.kind==='cover'?'':`<h2 class="slide-title">${s.t}</h2><p class="slide-subtitle">${s.sub||''}</p>`;
 const head=s.kind==='cover'?'':`<header class="slide-head"><div class="meta-row"><div class="kicker">${s.n||''}</div><div class="index">${String(i+1).padStart(2,'0')}　/　${String(data.length).padStart(2,'0')}</div></div>${title}</header>`;
-return `<section class="slide ${s.kind==='cover'?'cover':''} ${s.kind==='model'?'model-slide':''}" data-title="${esc(String(s.t).replace(/<[^>]+>/g,''))}" data-slide="${i+1}" aria-label="슬라이드 ${i+1}">${head}<div class="content ${s.kind==='cover'?'cover-content':''}">${content}</div>${footerMarkup(s,i)}</section>`}
+return `<section class="slide ${s.kind==='cover'?'cover':''} ${s.kind==='model'?'model-slide':''}" data-title="${esc(String(s.t).replace(/<[^>]+>/g,''))}" aria-label="슬라이드 ${i+1}">${head}<div class="content ${s.kind==='cover'?'cover-content':''}">${content}</div>${footerMarkup(s,i)}</section>`}
 stage.innerHTML=data.map(slideMarkup).join('')+`<section class="overview" id="overview"><div class="overview-head"><strong>발표 목차</strong><button class="nav-btn" id="closeOverview">닫기 ✕</button></div><div class="overview-grid" id="overviewGrid"></div></section>`;
 const slides=[...stage.querySelectorAll('.slide')],overview=document.getElementById('overview'),overviewGrid=document.getElementById('overviewGrid');
 data.forEach((s,i)=>{const b=document.createElement('button');b.className='thumb';b.innerHTML=`<b>${String(i+1).padStart(2,'0')}　/　${String(data.length).padStart(2,'0')}</b><span>${String(s.t).replace(/<[^>]+>/g,'')}</span>`;b.onclick=()=>{go(i);overview.classList.remove('show')};overviewGrid.appendChild(b)});
